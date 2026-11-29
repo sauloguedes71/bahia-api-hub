@@ -1,18 +1,17 @@
 import { NavLink } from 'react-router-dom'
-import { cn } from '@/lib/utils'
 import { BrandMark } from '@/components/ui/brand-mark'
+import { ThemeToggle } from '@/components/ui/theme-toggle'
+import { cn } from '@/lib/utils'
 import { mainRepoUrl, navItems } from '@/lib/modules'
 import { GithubIcon } from './github-icon'
-import { ThemeToggle } from '@/components/ui/theme-toggle'
 import { SearchTrigger } from './command-palette'
 
 interface SidebarProps {
   onNavigate?: () => void
-   onSearch?: () => void
+  onSearch?: () => void
   className?: string
 }
 
-const team = ['Saulo', 'Solano', 'Pedro'] as const
 const toPath = (id: string): string => (id === 'hub' ? '/' : `/${id}`)
 
 export function Sidebar({ onNavigate, onSearch, className }: SidebarProps) {
@@ -71,34 +70,17 @@ export function Sidebar({ onNavigate, onSearch, className }: SidebarProps) {
         </ul>
       </nav>
 
-      <div className="rounded-2xl bg-white p-4 shadow-soft ring-1 ring-slate-900/[0.06]">
-        <p className="text-xs font-medium text-slate-500">Equipe Front-End</p>
-        <div className="mt-3 flex items-center justify-between gap-3">
-          <ul className="flex -space-x-2" aria-label={team.join(', ')}>
-            {team.map((name) => (
-              <li
-                key={name}
-                title={name}
-                aria-hidden="true"
-                className="flex size-8 items-center justify-center rounded-full bg-gradient-to-br from-slate-100 to-slate-200 text-xs font-semibold text-slate-700 ring-2 ring-white"
-              >
-                {name[0]}
-              </li>
-            ))}
-          </ul>
-          <div className="flex items-center gap-2">
-  <ThemeToggle />
-  <a
-    href={mainRepoUrl}
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Repositório principal do projeto no GitHub (abre em nova aba)"
-    className="flex size-9 items-center justify-center rounded-lg bg-slate-900 text-white transition hover:-translate-y-0.5 hover:bg-slate-700 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-200 motion-reduce:hover:translate-y-0"
-  >
-    <GithubIcon className="size-[18px]" />
-  </a>
-</div>
-        </div>
+      <div className="flex items-center justify-between border-t border-slate-200/70 px-1 pt-4">
+        <ThemeToggle />
+        <a
+          href={mainRepoUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Código do hub no GitHub (abre em nova aba)"
+          className="flex size-9 items-center justify-center rounded-lg text-slate-500 transition hover:bg-white hover:text-slate-900 hover:shadow-sm focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-sky-200"
+        >
+          <GithubIcon className="size-[18px]" />
+        </a>
       </div>
     </aside>
   )

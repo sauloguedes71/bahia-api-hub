@@ -9,5 +9,5 @@ export const moduleRoutes: readonly ModuleRoute[] = [
   { path: 'clima', title: 'Módulo Clima', url: 'https://clima-data-one.vercel.app/' },
   { path: 'economia', title: 'Módulo Economia', url: 'https://eco-dashboard.1012413467.workers.dev/' },
   { path: 'educacao', title: 'Módulo Educação' },
-  { path: 'populacao', title: 'Módulo População', url: 'https://populacao-front.vercel.app/' },
+  { path: 'populacao', title: 'Módulo População', url: 'https://populacao-frontend-one.vercel.app/' },
 ]

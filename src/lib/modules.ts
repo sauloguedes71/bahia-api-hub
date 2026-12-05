@@ -54,7 +54,7 @@ export const dataModules: DataModule[] = [
   },
   {
     id: 'economia',
-    repoUrl: 'https://github.com/bahia-api-hub/modulo-economia',
+    repoUrl: 'https://github.com/Darkx32/eco-dashboard',
     name: 'Economia',
     description:
       'Acompanhe indicadores econômicos, PIB, emprego e renda da nossa região de forma simples.',

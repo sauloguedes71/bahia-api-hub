@@ -135,13 +135,13 @@ Publicado na Vercel. O `vercel.json` redireciona todas as rotas para o `index.ht
 
 ## 🧩 Módulos Integrados
 
-| Módulo | Repositório (GitHub) | Aplicação no Ar |
-| :--- | :--- | :--- |
-| **Clima** | [Acessar código](https://github.com/link-clima) | [Abrir módulo](https://clima-data-one.vercel.app) |
-| **Economia** | [Acessar código](https://github.com/Darkx32/eco-dashboard) | [Abrir módulo](https://eco-dashboard.1012413467.workers.dev/) |
-| **Educação** | [Acessar código](https://github.com/link-educacao) | [Abrir módulo](https://a3-bahiaedu.7h88hmgfgn.workers.dev/) |
-| **Eleições** | [Acessar código](https://github.com/link-eleicoes) | [Abrir módulo](https://elei-es-bahia-wh.vercel.app/) |
-| **População** | [Acessar código](https://github.com/link-populacao) | [Abrir módulo](https://populacao-front.vercel.app/) |
+| Módulo        | Repositório (GitHub)                                                     | Aplicação no Ar                                               |
+| :------------ | :----------------------------------------------------------------------- | :------------------------------------------------------------ |
+| **Clima**     | [Acessar código](https://github.com/link-clima)                          | [Abrir módulo](https://clima-data-one.vercel.app)             |
+| **Economia**  | [Acessar código](https://github.com/Darkx32/eco-dashboard)               | [Abrir módulo](https://eco-dashboard.1012413467.workers.dev/) |
+| **Educação**  | [Acessar código](https://github.com/remoscq/A3-SistemasDist)             | [Abrir módulo](https://a3-bahiaedu.7h88hmgfgn.workers.dev/)   |
+| **Eleições**  | [Acessar código](https://github.com/wherickmarinho/elei-es-bahia-wh.git) | [Abrir módulo](https://elei-es-bahia-wh.vercel.app/)          |
+| **População** | [Acessar código](https://github.com/guisilva19/populacao-front)          | [Abrir módulo](https://populacao-front.vercel.app/)           |
 
 ## Equipe
 

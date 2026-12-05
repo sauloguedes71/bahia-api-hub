@@ -69,7 +69,7 @@ export const dataModules: DataModule[] = [
   },
   {
     id: 'educacao',
-    repoUrl: 'https://github.com/bahia-api-hub/modulo-educacao',
+    repoUrl: 'https://github.com/remoscq/A3-SistemasDist',
     name: 'Educação',
     description:
       'Explore números sobre escolas, matrículas e desempenho educacional em toda a Bahia.',
@@ -84,7 +84,7 @@ export const dataModules: DataModule[] = [
   },
   {
     id: 'eleicoes',
-    repoUrl: 'https://github.com/bahia-api-hub/modulo-eleicoes',
+    repoUrl: 'https://github.com/wherickmarinho/elei-es-bahia-wh.git',
     name: 'Eleições',
     description:
       'Veja resultados eleitorais, perfil do eleitorado e a participação cidadã por município.',
@@ -99,7 +99,7 @@ export const dataModules: DataModule[] = [
   },
   {
     id: 'populacao',
-    repoUrl: 'https://github.com/bahia-api-hub/modulo-populacao',
+    repoUrl: 'https://github.com/guisilva19/populacao-front',
     name: 'População',
     description:
       'Descubra dados demográficos, crescimento populacional e características dos habitantes.',

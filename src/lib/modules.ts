@@ -39,7 +39,7 @@ export const mainRepoUrl = 'https://github.com/sauloguedes71/bahia-api-hub'
 export const dataModules: DataModule[] = [
   {
     id: 'clima',
-    repoUrl: 'https://github.com/bahia-api-hub/modulo-clima',
+    repoUrl: 'https://github.com/damgbi/clima_data.git',
     name: 'Clima',
     description:
       'Consulte dados meteorológicos, temperaturas, chuvas e previsões para os municípios baianos.',

@@ -137,7 +137,7 @@ Publicado na Vercel. O `vercel.json` redireciona todas as rotas para o `index.ht
 
 | Módulo        | Repositório (GitHub)                                                     | Aplicação no Ar                                               |
 | :------------ | :----------------------------------------------------------------------- | :------------------------------------------------------------ |
-| **Clima**     | [Acessar código](https://github.com/link-clima)                          | [Abrir módulo](https://clima-data-one.vercel.app)             |
+| **Clima**     | [Acessar código](https://github.com/damgbi/clima_data.git)               | [Abrir módulo](https://clima-data-one.vercel.app)             |
 | **Economia**  | [Acessar código](https://github.com/Darkx32/eco-dashboard)               | [Abrir módulo](https://eco-dashboard.1012413467.workers.dev/) |
 | **Educação**  | [Acessar código](https://github.com/remoscq/A3-SistemasDist)             | [Abrir módulo](https://a3-bahiaedu.7h88hmgfgn.workers.dev/)   |
 | **Eleições**  | [Acessar código](https://github.com/wherickmarinho/elei-es-bahia-wh.git) | [Abrir módulo](https://elei-es-bahia-wh.vercel.app/)          |
